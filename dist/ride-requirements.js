@@ -1814,7 +1814,7 @@ function openWindow() {
     const widgets = [
         { type: 'dropdown', name: 'ride', x: 5, y, width: 200, height: 14, items: ['(loading)'], selectedIndex: 0,
             onChange: (i) => { if (S.list[i] !== undefined) { selectRide(S.list[i]); S.follow = false; const c = S.win.findWidget('follow'); if (c) c.isChecked = false; recalc(true); } } },
-        { type: 'checkbox', name: 'follow', x: 210, y: y + 1, width: 105, height: 12, text: 'Follow building', isChecked: true,
+        { type: 'checkbox', name: 'follow', x: 210, y: y + 1, width: 105, height: 12, text: 'Auto-select ride', isChecked: true,
             onChange: (c) => { S.follow = c; } },
         { type: 'label', name: 'status', x: 5, y: y + 18, width: W - 10, height: 12, text: '' },
         { type: 'groupbox', x: 3, y: y + 32, width: W - 6, height: 52, text: 'Predicted ratings' },

@@ -1,0 +1,152 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index b5be17a..e73891d 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -337,7 +337,7 @@ else ()
+ 
+     # Compiler flags
+     set(DEBUG_LEVEL 0 CACHE STRING "Select debug level for compilation. Use value in range 0–3.")
+-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fstrict-aliasing -Werror -Wundef -Wmissing-declarations -Winit-self -Wall -Wextra -Wshadow")
++    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fstrict-aliasing  -Wundef -Wmissing-declarations -Winit-self -Wall -Wextra -Wshadow")
+     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wno-unknown-pragmas -Wno-missing-braces -Wno-comment -Wnonnull -Wno-unused-parameter -Wno-attributes")
+     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -DDEBUG=${DEBUG_LEVEL}")
+ 
+diff --git a/src/openrct2/command_line/SimulateCommands.cpp b/src/openrct2/command_line/SimulateCommands.cpp
+index fb0af60..301beb3 100644
+--- a/src/openrct2/command_line/SimulateCommands.cpp
++++ b/src/openrct2/command_line/SimulateCommands.cpp
+@@ -14,6 +14,15 @@
+ #include "../entity/EntityRegistry.h"
+ #include "../network/NetworkTypes.h"
+ #include "CommandLine.hpp"
++#include "../actions/GameActionRunner.h"
++#include "../actions/ride/RideSetStatusAction.h"
++#include "../ride/Ride.h"
++#include "../ride/RideData.h"
++#include "../ride/RideManager.hpp"
++#include "../scripting/ScriptEngine.h"
++#include <fstream>
++#include <sstream>
++#include <cstdlib>
+ 
+ #include <chrono>
+ #include <memory>
+@@ -49,6 +58,7 @@ namespace OpenRCT2
+         }
+ 
+         gOpenRCT2Headless = true;
++        gOpenRCT2NoGraphics = true;
+ 
+ #ifndef DISABLE_NETWORK
+         gNetworkStart = Network::Mode::server;
+@@ -62,12 +72,38 @@ namespace OpenRCT2
+                 return ExitCode::fail;
+             }
+ 
++            auto runJs = [&](const char* env) {
++                const char* f = std::getenv(env);
++                if (f == nullptr) return;
++                std::ifstream in(f); std::stringstream ss; ss << in.rdbuf();
++                auto& se = context->GetScriptEngine();
++                (void)se.Eval(ss.str());
++                se.Tick();
++            };
++            runJs("RR_JS_BEFORE");
++            if (std::getenv("RR_RETEST") != nullptr)
++            {
++                getGameState().cheats.disableAllBreakdowns = true;
++                for (auto st : { RideStatus::closed, RideStatus::closed, RideStatus::testing })
++                {
++                    for (auto& ride : RideManager(getGameState()))
++                    {
++                        if (!ride.getRideTypeDescriptor().flags.has(RtdFlag::hasTrack)) continue;
++                        auto a = GameActions::RideSetStatusAction(ride.id, st);
++                        auto r = GameActions::Execute(&a, getGameState());
++                        if (r.error != GameActions::Status::ok)
++                            fprintf(stderr, "status fail ride %d st %d: %s\n", (int)ride.id.ToUnderlying(), (int)st, r.getErrorMessage().c_str());
++                        if (st == RideStatus::closed) InvalidateTestResults(ride);
++                    }
++                }
++            }
+             Console::WriteLine("Running %d ticks...", ticks);
+             auto startTime = std::chrono::high_resolution_clock::now();
+             for (int32_t i = 0; i < ticks; i++)
+             {
+                 gameStateUpdateLogic();
+             }
++            runJs("RR_JS_AFTER");
+             auto endTime = std::chrono::high_resolution_clock::now();
+ 
+             Console::WriteLine(
+diff --git a/src/openrct2/ride/RideRatings.cpp b/src/openrct2/ride/RideRatings.cpp
+index 19d05d7..cacdbe0 100644
+--- a/src/openrct2/ride/RideRatings.cpp
++++ b/src/openrct2/ride/RideRatings.cpp
+@@ -8,6 +8,8 @@
+  *****************************************************************************/
+ 
+ #include "RideRatings.h"
++#include <cstdio>
++#include <cstdlib>
+ 
+ #include "../Cheats.h"
+ #include "../Context.h"
+@@ -902,9 +904,19 @@ namespace OpenRCT2
+                                                                                : rrd.RideShelter;
+ 
+         RideRating::Tuple ratings = rrd.BaseRatings;
++        static FILE* rrF = std::getenv("RR_RATE") ? fopen(std::getenv("RR_RATE"), "w") : nullptr;
++        int rrK = 0;
++        if (rrF) {
++            int tl = 0, tt = 0; for (auto& st : ride.getStations()) { tl += st.segmentLength; tt += st.segmentTime; }
++            fprintf(rrF, "S %d inv %d turns %d %d %d drops %d hd %d helices %d shel %d shsec %d prox %d scen %d reversals %d stations %d circuits %d trains %d cars %d len %d time %d launch %d\n", (int)ride.id.ToUnderlying(), (int)ride.numInversions, (int)ride.turnCountDefault,
++              (int)ride.turnCountBanked, (int)ride.turnCountSloped, (int)ride.numDrops, (int)ride.highestDropHeight, (int)ride.numHelices, (int)ride.shelteredLength, (int)ride.numShelteredSections,
++              0, 0, (int)state.AmountOfReversers, (int)ride.numStations, (int)ride.numCircuits, (int)ride.numTrains, (int)ride.numCarsPerTrain, tl, tt, (int)ride.launchSpeed);
++            fprintf(rrF, "P %d", (int)ride.id.ToUnderlying()); for (auto v : state.ProximityScores) fprintf(rrF, " %d", (int)v); fprintf(rrF, "\n");
++        }
+         // Apply Modifiers
+         for (const auto& modifier : rrd.Modifiers)
+         {
++            if (rrF) fprintf(rrF, "M %d %d %d %d %d\n", (int)ride.id.ToUnderlying(), rrK++, (int)ratings.excitement, (int)ratings.intensity, (int)ratings.nausea);
+             switch (modifier.type)
+             {
+                 case RatingsModifierType::bonusLength:
+@@ -1047,7 +1059,7 @@ namespace OpenRCT2
+                 }
+             }
+         }
+-        // Universl ratings adjustments
++        if (rrF) { fprintf(rrF, "M %d %d %d %d %d\n", (int)ride.id.ToUnderlying(), rrK++, (int)ratings.excitement, (int)ratings.intensity, (int)ratings.nausea); fflush(rrF); }
+         RideRatingsApplyIntensityPenalty(ratings);
+         RideRatingsApplyAdjustments(ride, ratings);
+         if (ride.ratings != ratings)
+diff --git a/src/openrct2/ride/Vehicle.cpp b/src/openrct2/ride/Vehicle.cpp
+index f9f5453..64a8d35 100644
+--- a/src/openrct2/ride/Vehicle.cpp
++++ b/src/openrct2/ride/Vehicle.cpp
+@@ -8,6 +8,8 @@
+  *****************************************************************************/
+ 
+ #include "Vehicle.h"
++#include <cstdio>
++#include <cstdlib>
+ 
+ #include "../Context.h"
+ #include "../Diagnostic.h"
+@@ -516,6 +518,16 @@ namespace OpenRCT2
+         if (curTrackLoc != curRide->curTestTrackLocation)
+         {
+             curRide->curTestTrackLocation = curTrackLoc;
++            {
++                static FILE* rrT = std::getenv("RR_TRACE") ? fopen(std::getenv("RR_TRACE"), "w") : nullptr;
++                if (rrT) {
++                    uint32_t tm = 0; int nc = 0;
++                    for (Vehicle* v = this; v != nullptr; v = getGameState().entities.getEntity<Vehicle>(v->next_vehicle_on_train)) { tm += v->mass; nc++; }
++                    fprintf(rrT, "%d %u %d %d %d %d %d %d %d %d %d %u %d %d %d\n", (int)ride.ToUnderlying(), getGameState().currentTicks, (int)GetTrackType(),
++                        TrackLocation.x, TrackLocation.y, TrackLocation.z, (int)track_progress, z, velocity, acceleration, remaining_distance, tm, nc, (int)curRide->highestDropHeight, (int)status);
++                    fflush(rrT);
++                }
++            }
+ 
+             if (currentStation.entrance.isNull())
+                 return;

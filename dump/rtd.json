@@ -1,0 +1,12505 @@
+[
+ {
+  "id": 0,
+  "enum": "RIDE_TYPE_SPIRAL_ROLLER_COASTER",
+  "name": "spiral_rc",
+  "file": "SpiralRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   17
+  ],
+  "legacyBoost": [
+   17,
+   17
+  ],
+  "heights": [
+   19,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   7,
+   7
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    330,
+    30,
+    30
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     819,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     140434,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     51366,
+     85019,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     400497,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     36864,
+     30384,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     28235,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     43690,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     36864,
+     30384,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 1,
+  "enum": "RIDE_TYPE_STAND_UP_ROLLER_COASTER",
+  "name": "stand_up_rc",
+  "file": "StandUpRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   25,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    250,
+    300,
+    300
+   ],
+   "unreliability": 17,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     123987,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     59578
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     34952,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     28398,
+     30427
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     20,
+     30
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     50,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     59578
+    ]
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "enum": "RIDE_TYPE_SUSPENDED_SWINGING_COASTER",
+  "name": "suspended_swinging_rc",
+  "file": "SuspendedSwingingCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   24,
+   40,
+   29,
+   8
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    330,
+    290,
+    350
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     10,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     32768,
+     23831,
+     79437
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     48036
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6971,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     8,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     786432,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     60,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     150,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     32768,
+     23831,
+     79437
+    ]
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "enum": "RIDE_TYPE_INVERTED_ROLLER_COASTER",
+  "name": "inverted_rc",
+  "file": "InvertedRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   0,
+   38
+  ],
+  "legacyBoost": [
+   0,
+   38
+  ],
+  "heights": [
+   42,
+   40,
+   29,
+   8
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   5,
+   7
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    360,
+    280,
+    320
+   ],
+   "unreliability": 17,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     42,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     29789,
+     55606
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     29552,
+     57186
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     39009,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     15291,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     12,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     15657,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     30,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     29789,
+     55606
+    ]
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "enum": "RIDE_TYPE_JUNIOR_ROLLER_COASTER",
+  "name": "junior_rc",
+  "file": "JuniorRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   16
+  ],
+  "legacyBoost": [
+   17,
+   16,
+   1
+  ],
+  "heights": [
+   12,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    240,
+    250,
+    180
+   ],
+   "unreliability": 13,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     20480,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     1,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     20480,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "enum": "RIDE_TYPE_MINIATURE_RAILWAY",
+  "name": "miniature_railway",
+  "file": "MiniatureRailway.h",
+  "category": "transport",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isTransportRide",
+   "showInTrackDesigner",
+   "supportsLevelCrossings",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   7,
+   32,
+   5,
+   9
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    250,
+    0,
+    0
+   ],
+   "unreliability": 11,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     140434,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     -6425,
+     6553,
+     23405
+    ],
+    [
+     "bonusProximity",
+     0,
+     8946,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     20915,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     13107200,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementUnsheltered",
+     4,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "enum": "RIDE_TYPE_MONORAIL",
+  "name": "monorail",
+  "file": "Monorail.h",
+  "category": "transport",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isTransportRide",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   8,
+   32,
+   8,
+   9
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    200,
+    0,
+    0
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     93622,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     70849,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     218453,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     21845,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     5140,
+     6553,
+     18724
+    ],
+    [
+     "bonusProximity",
+     0,
+     8946,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     16732,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementUnsheltered",
+     4,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "enum": "RIDE_TYPE_MINI_SUSPENDED_COASTER",
+  "name": "mini_suspended_rc",
+  "file": "MiniSuspendedCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   10,
+   24,
+   24,
+   8
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    250,
+    270
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     45,
+     15,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     34179,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     58254,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     19275,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     13943,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     524288,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     130,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     13107200,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "enum": "RIDE_TYPE_BOAT_HIRE",
+  "name": "boat_hire",
+  "file": "BoatHire.h",
+  "category": "water",
+  "flags": [
+   "allowMusic",
+   "checkForStalling",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "noTestMode",
+   "supportsMultipleColourSchemes",
+   "trackMustBeOnWater"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   16,
+   0,
+   3
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    190,
+    80,
+    90
+   ],
+   "unreliability": 7,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusBoatHireNoCircuit",
+     0,
+     20,
+     0,
+     0
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     22310,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "enum": "RIDE_TYPE_WOODEN_WILD_MOUSE",
+  "name": "wooden_wild_mouse",
+  "file": "WoodenWildMouse.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   14,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    290,
+    290,
+    210
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     8,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     102400,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     8,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     150,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     3,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     102400,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "enum": "RIDE_TYPE_STEEPLECHASE",
+  "name": "steeplechase",
+  "file": "Steeplechase.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   14,
+   24,
+   7,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    270,
+    240,
+    180
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     75,
+     9,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     20480,
+     20852,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     4,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     524288,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     50,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     15728640,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     20480,
+     20852,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "enum": "RIDE_TYPE_CAR_RIDE",
+  "name": "car_ride",
+  "file": "CarRide.h",
+  "category": "gentle",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   6,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    200,
+    50,
+    0
+   ],
+   "unreliability": 12,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     11437
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     6553,
+     4681
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     13107200,
+     8,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "enum": "RIDE_TYPE_LAUNCHED_FREEFALL",
+  "name": "launched_freefall",
+  "file": "LaunchedFreefall.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "noWallsAroundTrack",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   32,
+   3,
+   2
+  ],
+  "operating": [
+   10,
+   40
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    270,
+    300,
+    350
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusDownwardLaunch",
+     0,
+     30,
+     65,
+     45
+    ],
+    [
+     "bonusLaunchedFreefallSpecial",
+     0,
+     0,
+     1355917,
+     451972
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "enum": "RIDE_TYPE_BOBSLEIGH_COASTER",
+  "name": "bobsleigh_rc",
+  "file": "BobsleighCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   19,
+   24,
+   5,
+   7
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    320,
+    250
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     20,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     65536,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementMaxSpeed",
+     786432,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     65536,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "enum": "RIDE_TYPE_OBSERVATION_TOWER",
+  "name": "observation_tower",
+  "file": "ObservationTower.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "noWallsAroundTrack",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   32,
+   3,
+   2
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    150,
+    0,
+    10
+   ],
+   "unreliability": 15,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     83662,
+     0,
+     0
+    ],
+    [
+     "bonusTowerRide",
+     0,
+     45875,
+     0,
+     26214
+    ],
+    [
+     "requirementUnsheltered",
+     5,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "enum": "RIDE_TYPE_LOOPING_ROLLER_COASTER",
+  "name": "looping_rc",
+  "file": "LoopingRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "poweredLaunchAffectsReliability",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   18,
+   18
+  ],
+  "legacyBoost": [
+   18,
+   18
+  ],
+  "heights": [
+   35,
+   24,
+   5,
+   7
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    300,
+    50,
+    20
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     15,
+     30
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     14,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "enum": "RIDE_TYPE_DINGHY_SLIDE",
+  "name": "dinghy_slide",
+  "file": "DinghySlide.h",
+  "category": "water",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasCoveredPieces",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   15,
+   24,
+   5,
+   7
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    270,
+    200,
+    150
+   ],
+   "unreliability": 13,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     50,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     65536,
+     29789,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     9175040,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     65536,
+     29789,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "enum": "RIDE_TYPE_MINE_TRAIN_COASTER",
+  "name": "mine_train_rc",
+  "file": "MineTrainCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   21,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    290,
+    230,
+    210
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     19275,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     21472,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     16732,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     8,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "enum": "RIDE_TYPE_CHAIRLIFT",
+  "name": "chairlift",
+  "file": "Chairlift.h",
+  "category": "transport",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isSuspended",
+   "isTransportRide",
+   "runningSpeedAffectsReliability",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   40,
+   32,
+   28,
+   2
+  ],
+  "operating": [
+   1,
+   4
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    160,
+    40,
+    50
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     7430,
+     3476,
+     4574
+    ],
+    [
+     "bonusSheltered",
+     0,
+     -19275,
+     21845,
+     23405
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     9830400,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementStations",
+     1,
+     0,
+     2,
+     1
+    ],
+    [
+     "requirementUnsheltered",
+     4,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "enum": "RIDE_TYPE_CORKSCREW_ROLLER_COASTER",
+  "name": "corkscrew_rc",
+  "file": "CorkscrewRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   28,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    300,
+    50,
+    20
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     12,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "enum": "RIDE_TYPE_MAZE",
+  "name": "maze",
+  "file": "Maze.h",
+  "category": "gentle",
+  "flags": [
+   "describeAsInside",
+   "guestsCanUseUmbrella",
+   "hasEntranceAndExit",
+   "hasSinglePieceStation",
+   "hasTrack",
+   "hasTrackColourSupports",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   6,
+   24,
+   0,
+   1
+  ],
+  "operating": [
+   1,
+   64
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    130,
+    50,
+    0
+   ],
+   "unreliability": 8,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusMazeSize",
+     100,
+     1,
+     2,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     22310,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "enum": "RIDE_TYPE_SPIRAL_SLIDE",
+  "name": "spiral_slide",
+  "file": "SpiralSlide.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   15,
+   128,
+   0,
+   2
+  ],
+  "operating": [
+   1,
+   5
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    150,
+    140,
+    90
+   ],
+   "unreliability": 8,
+   "shelter": 2,
+   "relax": false,
+   "mods": [
+    [
+     "bonusSlideUnlimitedRides",
+     0,
+     40,
+     20,
+     25
+    ],
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "enum": "RIDE_TYPE_GO_KARTS",
+  "name": "go_karts",
+  "file": "GoKarts.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "guestsWillRideAgain",
+   "hasEntranceAndExit",
+   "hasOneStation",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "noTestMode",
+   "noWallsAroundTrack",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   8,
+   24,
+   2,
+   1
+  ],
+  "operating": [
+   1,
+   10
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    142,
+    173,
+    40
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     700,
+     32768,
+     0,
+     0
+    ],
+    [
+     "bonusGoKartRace",
+     4,
+     140,
+     50,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     4458,
+     3476,
+     5718
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     5461,
+     6553
+    ],
+    [
+     "bonusSheltered",
+     0,
+     2570,
+     8738,
+     2340
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     16732,
+     0,
+     0
+    ],
+    [
+     "requirementUnsheltered",
+     6,
+     2,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "enum": "RIDE_TYPE_LOG_FLUME",
+  "name": "log_flume",
+  "file": "LogFlume.h",
+  "category": "water",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   10,
+   24,
+   7,
+   9
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    150,
+    55,
+    30
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     2000,
+     7208,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     531372,
+     655360,
+     301111
+    ],
+    [
+     "bonusDuration",
+     300,
+     13107,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     22291,
+     20860,
+     4574
+    ],
+    [
+     "bonusDrops",
+     0,
+     69905,
+     62415,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "enum": "RIDE_TYPE_RIVER_RAPIDS",
+  "name": "river_rapids",
+  "file": "RiverRapids.h",
+  "category": "water",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "noWallsAroundTrack",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   9,
+   32,
+   14,
+   15
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    120,
+    70,
+    50
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     2000,
+     6225,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     30,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     115130,
+     159411,
+     106274
+    ],
+    [
+     "bonusDuration",
+     500,
+     13107,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     22598,
+     5718
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     31314,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     13943,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     13107200,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "enum": "RIDE_TYPE_DODGEMS",
+  "name": "dodgems",
+  "file": "Dodgems.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasMusicByDefault",
+   "hasRoofOverWholeRide",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isFlatRide",
+   "noTestMode",
+   "noWallsAroundTrack",
+   "slightlyInterestingToLookAt"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   9,
+   48,
+   2,
+   2
+  ],
+  "operating": [
+   20,
+   180
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    130,
+    50,
+    35
+   ],
+   "unreliability": 16,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     1,
+     -2,
+     0
+    ],
+    [
+     "bonusNumTrains",
+     4,
+     80,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "enum": "RIDE_TYPE_SWINGING_SHIP",
+  "name": "swinging_ship",
+  "file": "SwingingShip.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   112,
+   7,
+   11
+  ],
+  "operating": [
+   7,
+   25
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    150,
+    190,
+    141
+   ],
+   "unreliability": 10,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     5,
+     5,
+     10
+    ],
+    [
+     "bonusScenery",
+     0,
+     16732,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "enum": "RIDE_TYPE_SWINGING_INVERTER_SHIP",
+  "name": "swinging_inverter_ship",
+  "file": "SwingingInverterShip.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   15,
+   176,
+   7,
+   11
+  ],
+  "operating": [
+   7,
+   15
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    250,
+    270,
+    274
+   ],
+   "unreliability": 16,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     11,
+     22,
+     22
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "enum": "RIDE_TYPE_FOOD_STALL",
+  "name": "food_stall",
+  "file": "FoodStall.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack",
+   "sellsFood"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 29,
+  "enum": "RIDE_TYPE_1D",
+  "missing": true
+ },
+ {
+  "id": 30,
+  "enum": "RIDE_TYPE_DRINK_STALL",
+  "name": "drink_stall",
+  "file": "DrinkStall.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack",
+   "sellsDrinks"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 31,
+  "enum": "RIDE_TYPE_1F",
+  "missing": true
+ },
+ {
+  "id": 32,
+  "enum": "RIDE_TYPE_SHOP",
+  "name": "shop",
+  "file": "Shop.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 33,
+  "enum": "RIDE_TYPE_MERRY_GO_ROUND",
+  "name": "merry_go_round",
+  "file": "MerryGoRound.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasMusicByDefault",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "requireExplicitListingInMusicObjects",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   64,
+   3,
+   2
+  ],
+  "operating": [
+   4,
+   25
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    60,
+    15,
+    30
+   ],
+   "unreliability": 16,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonusRotations",
+     0,
+     5,
+     5,
+     5
+    ],
+    [
+     "bonusScenery",
+     0,
+     19521,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "enum": "RIDE_TYPE_22",
+  "missing": true
+ },
+ {
+  "id": 35,
+  "enum": "RIDE_TYPE_INFORMATION_KIOSK",
+  "name": "information_kiosk",
+  "file": "InformationKiosk.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 36,
+  "enum": "RIDE_TYPE_TOILETS",
+  "name": "toilets",
+  "file": "Toilets.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "describeAsInside",
+   "guestsShouldGoInsideFacility",
+   "hasSinglePieceStation",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": [
+   4,
+   4
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 37,
+  "enum": "RIDE_TYPE_FERRIS_WHEEL",
+  "name": "ferris_wheel",
+  "file": "FerrisWheel.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasSinglePieceStation",
+   "hasTrackColourMain",
+   "hasVehicleColours",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "slightlyInterestingToLookAt",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   176,
+   3,
+   2
+  ],
+  "operating": [
+   1,
+   3
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    60,
+    25,
+    30
+   ],
+   "unreliability": 16,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusRotations",
+     0,
+     25,
+     25,
+     25
+    ],
+    [
+     "bonusScenery",
+     0,
+     41831,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "enum": "RIDE_TYPE_MOTION_SIMULATOR",
+  "name": "motion_simulator",
+  "file": "MotionSimulator.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "slightlyInterestingToLookAt",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   64,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 21,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonusMotionSimulatorMode",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "enum": "RIDE_TYPE_3D_CINEMA",
+  "name": "3d_cinema",
+  "file": "3DCinema.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "describeAsInside",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   128,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 21,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonus3DCinemaMode",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "enum": "RIDE_TYPE_TOP_SPIN",
+  "name": "top_spin",
+  "file": "TopSpin.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   112,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 19,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusTopSpinMode",
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "enum": "RIDE_TYPE_SPACE_RINGS",
+  "name": "space_rings",
+  "file": "SpaceRings.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noWallsAroundTrack",
+   "singleSession",
+   "slightlyInterestingToLookAt"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   48,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    150,
+    210,
+    650
+   ],
+   "unreliability": 7,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "enum": "RIDE_TYPE_REVERSE_FREEFALL_COASTER",
+  "name": "reverse_freefall_rc",
+  "file": "ReverseFreefallCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLoadOptions",
+   "hasLsmBehaviourOnFlat",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   40,
+   40
+  ],
+  "legacyBoost": [
+   40,
+   40
+  ],
+  "heights": [
+   255,
+   32,
+   4,
+   7
+  ],
+  "operating": [
+   7,
+   30
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    200,
+    320,
+    280
+   ],
+   "unreliability": 25,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     327,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     60,
+     15,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     436906,
+     436906,
+     320398
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     41704,
+     59578
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     28398,
+     11702
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     25
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     34,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "enum": "RIDE_TYPE_LIFT",
+  "name": "lift",
+  "file": "Lift.h",
+  "category": "transport",
+  "flags": [
+   "allowExtraTowerBases",
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isTransportRide",
+   "noWallsAroundTrack",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   32,
+   3,
+   2
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    111,
+    35,
+    30
+   ],
+   "unreliability": 15,
+   "shelter": 7,
+   "relax": false,
+   "mods": [
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     83662,
+     0,
+     0
+    ],
+    [
+     "bonusTowerRide",
+     0,
+     45875,
+     0,
+     26214
+    ],
+    [
+     "requirementUnsheltered",
+     5,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "enum": "RIDE_TYPE_VERTICAL_DROP_ROLLER_COASTER",
+  "name": "vertical_drop_rc",
+  "file": "VerticalDropCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   68
+  ],
+  "legacyBoost": [
+   17,
+   68
+  ],
+  "heights": [
+   55,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    320,
+    80,
+    30
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     4000,
+     1146,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     97418,
+     141699,
+     70849
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     58254,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     20,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     1,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "enum": "RIDE_TYPE_CASH_MACHINE",
+  "name": "cash_machine",
+  "file": "CashMachine.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "hasSinglePieceStation",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 46,
+  "enum": "RIDE_TYPE_TWIST",
+  "name": "twist",
+  "file": "Twist.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   64,
+   3,
+   2
+  ],
+  "operating": [
+   3,
+   6,
+   3
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    113,
+    97,
+    190
+   ],
+   "unreliability": 16,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusRotations",
+     0,
+     20,
+     20,
+     20
+    ],
+    [
+     "bonusScenery",
+     0,
+     13943,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "enum": "RIDE_TYPE_HAUNTED_HOUSE",
+  "name": "haunted_house",
+  "file": "HauntedHouse.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "describeAsInside",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   160,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    341,
+    153,
+    10
+   ],
+   "unreliability": 8,
+   "shelter": 7,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 48,
+  "enum": "RIDE_TYPE_FIRST_AID",
+  "name": "first_aid",
+  "file": "FirstAid.h",
+  "category": "shop",
+  "flags": [
+   "cannotHaveGaps",
+   "describeAsInside",
+   "guestsShouldGoInsideFacility",
+   "hasSinglePieceStation",
+   "isFlatRide",
+   "isShopOrFacility",
+   "listVehiclesSeparately",
+   "noTestMode",
+   "noVehicles",
+   "noWallsAroundTrack"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   0,
+   0
+  ],
+  "operating": [
+   8,
+   8
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "stall",
+   "base": [
+    null,
+    null,
+    null
+   ],
+   "unreliability": 1,
+   "shelter": null,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 49,
+  "enum": "RIDE_TYPE_CIRCUS",
+  "name": "circus",
+  "file": "Circus.h",
+  "category": "gentle",
+  "flags": [
+   "cannotHaveGaps",
+   "describeAsInside",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasMusicByDefault",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   128,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    210,
+    30,
+    0
+   ],
+   "unreliability": 9,
+   "shelter": 7,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 50,
+  "enum": "RIDE_TYPE_GHOST_TRAIN",
+  "name": "ghost_train",
+  "file": "GhostTrain.h",
+  "category": "gentle",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLandscapeDoors",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   8,
+   24,
+   6,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    200,
+    20,
+    3
+   ],
+   "unreliability": 12,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     11437
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     6553,
+     4681
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     11796480,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "enum": "RIDE_TYPE_TWISTER_ROLLER_COASTER",
+  "name": "twister_rc",
+  "file": "TwisterRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   68
+  ],
+  "legacyBoost": [
+   17,
+   68
+  ],
+  "heights": [
+   40,
+   24,
+   8,
+   9
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   5,
+   8
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    350,
+    40,
+    30
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     32768,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     12,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     32768,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "enum": "RIDE_TYPE_WOODEN_ROLLER_COASTER",
+  "name": "wooden_rc",
+  "file": "WoodenRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   0,
+   68
+  ],
+  "legacyBoost": [
+   0,
+   68
+  ],
+  "heights": [
+   41,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   5,
+   7
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    320,
+    260,
+    200
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     34555,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     15
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     34555,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "enum": "RIDE_TYPE_SIDE_FRICTION_ROLLER_COASTER",
+  "name": "side_friction_rc",
+  "file": "SideFrictionRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   18,
+   24,
+   4,
+   11
+  ],
+  "operating": null,
+  "lift": [
+   3,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    250,
+    200,
+    150
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     28672,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     327680,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     16384000,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     28672,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "enum": "RIDE_TYPE_STEEL_WILD_MOUSE",
+  "name": "steel_wild_mouse",
+  "file": "SteelWildMouse.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    250,
+    210
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     8,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     102400,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     150,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     102400,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "enum": "RIDE_TYPE_MULTI_DIMENSION_ROLLER_COASTER",
+  "name": "multi_dimension_rc",
+  "file": "MultiDimensionRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasInvertedVariant",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasSeatRotation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   40,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    375,
+    195,
+    479
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     4,
+     1,
+     1
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "enum": "RIDE_TYPE_MULTI_DIMENSION_ROLLER_COASTER_ALT",
+  "name": "multi_dimension_rc_alt",
+  "file": "MultiDimensionRollerCoaster.h",
+  "category": "none",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasDrops",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasSeatRotation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isDummyType",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   40,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    375,
+    195,
+    479
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     4,
+     1,
+     1
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "enum": "RIDE_TYPE_FLYING_ROLLER_COASTER",
+  "name": "flying_rc",
+  "file": "FlyingRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasInvertedVariant",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "startConstructionInverted",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   30,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    435,
+    185,
+    433
+   ],
+   "unreliability": 17,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "enum": "RIDE_TYPE_FLYING_ROLLER_COASTER_ALT",
+  "name": "flying_rc_alt",
+  "file": "FlyingRollerCoaster.h",
+  "category": "none",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasDrops",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isDummyType",
+   "startConstructionInverted",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   30,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    435,
+    185,
+    433
+   ],
+   "unreliability": 17,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "enum": "RIDE_TYPE_VIRGINIA_REEL",
+  "name": "virginia_reel",
+  "file": "VirginiaReel.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   14,
+   24,
+   6,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   3,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    210,
+    190,
+    370
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     110592,
+     29789,
+     59578
+    ],
+    [
+     "bonusTurns",
+     0,
+     52012,
+     26075,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     43690,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     13762560,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     110592,
+     29789,
+     59578
+    ]
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "enum": "RIDE_TYPE_SPLASH_BOATS",
+  "name": "splash_boats",
+  "file": "SplashBoats.h",
+  "category": "water",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   24,
+   7,
+   11
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    146,
+    35,
+    30
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     2000,
+     7208,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     797059,
+     655360,
+     301111
+    ],
+    [
+     "bonusDuration",
+     500,
+     13107,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     22291,
+     20860,
+     4574
+    ],
+    [
+     "bonusDrops",
+     0,
+     87381,
+     93622,
+     62259
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "enum": "RIDE_TYPE_MINI_HELICOPTERS",
+  "name": "mini_helicopters",
+  "file": "MiniHelicopters.h",
+  "category": "gentle",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   7,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    160,
+    40,
+    0
+   ],
+   "unreliability": 12,
+   "shelter": 6,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     4574
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     6553,
+     4681
+    ],
+    [
+     "bonusProximity",
+     0,
+     8946,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     10485760,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "enum": "RIDE_TYPE_LAY_DOWN_ROLLER_COASTER",
+  "name": "lay_down_rc",
+  "file": "LayDownRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasInvertedVariant",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   26,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    385,
+    115,
+    275
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     4,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "enum": "RIDE_TYPE_SUSPENDED_MONORAIL",
+  "name": "suspended_monorail",
+  "file": "SuspendedMonorail.h",
+  "category": "transport",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "isSuspended",
+   "isTransportRide",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   40,
+   32,
+   8
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    215,
+    23,
+    8
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     93622,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     70849,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     218453,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     21845,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     5140,
+     6553,
+     18724
+    ],
+    [
+     "bonusProximity",
+     0,
+     12525,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementUnsheltered",
+     4,
+     4,
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "enum": "RIDE_TYPE_LAY_DOWN_ROLLER_COASTER_ALT",
+  "name": "lay_down_rc_alt",
+  "file": "LayDownRollerCoaster.h",
+  "category": "none",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasDrops",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isDummyType",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   26,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    385,
+    115,
+    275
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     38130,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     4,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     38130,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "enum": "RIDE_TYPE_REVERSER_ROLLER_COASTER",
+  "name": "reverser_rc",
+  "file": "ReverserRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "layeredVehiclePreview",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   18,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   3,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    240,
+    180,
+    170
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusReversals",
+     6,
+     20,
+     20,
+     20
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     28672,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementReversals",
+     1,
+     8,
+     1,
+     1
+    ],
+    [
+     "requirementLength",
+     13107200,
+     2,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     28672,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "enum": "RIDE_TYPE_HEARTLINE_TWISTER_COASTER",
+  "name": "heartline_twister_rc",
+  "file": "HeartlineTwisterCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   22,
+   24,
+   15,
+   9
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    300,
+    170,
+    165
+   ],
+   "unreliability": 18,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     20,
+     4,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     97418,
+     123987,
+     70849
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     44683,
+     89367
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     52150,
+     57186
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     53052,
+     55705
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     34952,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     9841,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     3904,
+     0,
+     0
+    ],
+    [
+     "requirementInversions",
+     1,
+     4,
+     1,
+     1
+    ],
+    [
+     "requirementNumDrops",
+     1,
+     4,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     44683,
+     89367
+    ]
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "enum": "RIDE_TYPE_MINI_GOLF",
+  "name": "mini_golf",
+  "file": "MiniGolf.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "hasEntranceAndExit",
+   "hasOneStation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "noTestMode",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   7,
+   32,
+   2,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    150,
+    90,
+    0
+   ],
+   "unreliability": 0,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     0
+    ],
+    [
+     "bonusHoles",
+     6,
+     6,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     5140,
+     6553,
+     4681
+    ],
+    [
+     "bonusProximity",
+     0,
+     15657,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     27887,
+     0,
+     0
+    ],
+    [
+     "bonusHoles",
+     31,
+     5,
+     0,
+     0
+    ],
+    [
+     "requirementHoles",
+     1,
+     8,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "enum": "RIDE_TYPE_GIGA_COASTER",
+  "name": "giga_rc",
+  "file": "GigaCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowCableLiftHill",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   68
+  ],
+  "legacyBoost": [
+   17,
+   68,
+   4
+  ],
+  "heights": [
+   86,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   5,
+   8
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    385,
+    40,
+    35
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     819,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     140434,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     51366,
+     85019,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     400497,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     36864,
+     30384,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     28235,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     43690,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     20,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     16,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     36864,
+     30384,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "enum": "RIDE_TYPE_ROTO_DROP",
+  "name": "roto_drop",
+  "file": "RotoDrop.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "noWallsAroundTrack",
+   "showInTrackDesigner",
+   "singleSession",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   32,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    350,
+    350
+   ],
+   "unreliability": 24,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     25098,
+     0,
+     0
+    ],
+    [
+     "bonusRotoDrop",
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "enum": "RIDE_TYPE_FLYING_SAUCERS",
+  "name": "flying_saucers",
+  "file": "FlyingSaucers.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasMusicByDefault",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "noTestMode",
+   "noWallsAroundTrack",
+   "singleSession"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   9,
+   48,
+   2,
+   2
+  ],
+  "operating": [
+   20,
+   180
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    240,
+    55,
+    39
+   ],
+   "unreliability": 32,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     1,
+     -2,
+     0
+    ],
+    [
+     "bonusNumTrains",
+     4,
+     80,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "enum": "RIDE_TYPE_CROOKED_HOUSE",
+  "name": "crooked_house",
+  "file": "CrookedHouse.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "describeAsInside",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   96,
+   3,
+   2
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    215,
+    62,
+    34
+   ],
+   "unreliability": 5,
+   "shelter": 7,
+   "relax": false,
+   "mods": []
+  }
+ },
+ {
+  "id": 72,
+  "enum": "RIDE_TYPE_MONORAIL_CYCLES",
+  "name": "monorail_cycles",
+  "file": "MonorailCycles.h",
+  "category": "gentle",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "noTestMode",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   5,
+   24,
+   8,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    140,
+    20,
+    0
+   ],
+   "unreliability": 4,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     4574
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     5140,
+     6553,
+     2340
+    ],
+    [
+     "bonusProximity",
+     0,
+     8946,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     9175040,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "enum": "RIDE_TYPE_COMPACT_INVERTED_COASTER",
+  "name": "compact_inverted_rc",
+  "file": "CompactInvertedCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "reverseInclineLaunchAffectsReliability",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   27,
+   40,
+   29,
+   8
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    315,
+    280,
+    320
+   ],
+   "unreliability": 21,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     42,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     30980,
+     55606
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     29552,
+     57186
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     39009,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     15291,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     15657,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     30,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     30980,
+     55606
+    ]
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "enum": "RIDE_TYPE_WATER_COASTER",
+  "name": "water_coaster",
+  "file": "WaterCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasCoveredPieces",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   16
+  ],
+  "legacyBoost": [
+   17,
+   16,
+   1
+  ],
+  "heights": [
+   18,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    270,
+    280,
+    210
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     20480,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     8,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     1,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementSplashdown",
+     0,
+     8,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     20480,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "enum": "RIDE_TYPE_AIR_POWERED_VERTICAL_COASTER",
+  "name": "air_powered_vertical_rc",
+  "file": "AirPoweredVerticalCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   40,
+   40,
+   13
+  ],
+  "legacyBoost": [
+   40,
+   40
+  ],
+  "heights": [
+   255,
+   32,
+   4,
+   7
+  ],
+  "operating": [
+   30,
+   50
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    413,
+    250,
+    280
+   ],
+   "unreliability": 28,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     327,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     60,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     509724,
+     364088,
+     320398
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     59578
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     21845,
+     11702
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     34,
+     4,
+     1,
+     1
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     59578
+    ]
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "enum": "RIDE_TYPE_INVERTED_HAIRPIN_COASTER",
+  "name": "inverted_hairpin_rc",
+  "file": "InvertedHairpinCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   24,
+   24,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    300,
+    265,
+    225
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     8,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     102400,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     8,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     150,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     3,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     102400,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "enum": "RIDE_TYPE_MAGIC_CARPET",
+  "name": "magic_carpet",
+  "file": "MagicCarpet.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   15,
+   176,
+   7,
+   11
+  ],
+  "operating": [
+   7,
+   15
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    245,
+    160,
+    260
+   ],
+   "unreliability": 16,
+   "shelter": 0,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     10,
+     20,
+     20
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "enum": "RIDE_TYPE_SUBMARINE_RIDE",
+  "name": "submarine_ride",
+  "file": "SubmarineRide.h",
+  "category": "water",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "supportsMultipleColourSchemes",
+   "trackMustBeOnWater"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   255,
+   16,
+   0,
+   3
+  ],
+  "operating": null,
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    220,
+    180,
+    140
+   ],
+   "unreliability": 7,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     22310,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "enum": "RIDE_TYPE_RIVER_RAFTS",
+  "name": "river_rafts",
+  "file": "RiverRafts.h",
+  "category": "water",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   12,
+   24,
+   7,
+   11
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    145,
+    25,
+    34
+   ],
+   "unreliability": 12,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     2000,
+     7208,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     531372,
+     655360,
+     301111
+    ],
+    [
+     "bonusDuration",
+     500,
+     13107,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     22291,
+     20860,
+     4574
+    ],
+    [
+     "bonusDrops",
+     0,
+     78643,
+     93622,
+     62259
+    ],
+    [
+     "bonusProximity",
+     0,
+     13420,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "enum": "RIDE_TYPE_50",
+  "missing": true
+ },
+ {
+  "id": 81,
+  "enum": "RIDE_TYPE_ENTERPRISE",
+  "name": "enterprise",
+  "file": "Enterprise.h",
+  "category": "thrill",
+  "flags": [
+   "allowMusic",
+   "cannotHaveGaps",
+   "guestsWillRideAgain",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasSinglePieceStation",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isFlatRide",
+   "listVehiclesSeparately",
+   "noWallsAroundTrack",
+   "singleSession",
+   "vehicleIsIntegral"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   160,
+   3,
+   2
+  ],
+  "operating": [
+   10,
+   20
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "flatRide",
+   "base": [
+    360,
+    455,
+    572
+   ],
+   "unreliability": 22,
+   "shelter": 3,
+   "relax": false,
+   "mods": [
+    [
+     "bonusOperationOption",
+     0,
+     1,
+     16,
+     16
+    ],
+    [
+     "bonusScenery",
+     0,
+     19521,
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "enum": "RIDE_TYPE_52",
+  "missing": true
+ },
+ {
+  "id": 83,
+  "enum": "RIDE_TYPE_53",
+  "missing": true
+ },
+ {
+  "id": 84,
+  "enum": "RIDE_TYPE_54",
+  "missing": true
+ },
+ {
+  "id": 85,
+  "enum": "RIDE_TYPE_55",
+  "missing": true
+ },
+ {
+  "id": 86,
+  "enum": "RIDE_TYPE_INVERTED_IMPULSE_COASTER",
+  "name": "inverted_impulse_rc",
+  "file": "InvertedImpulseCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "isSuspended",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   45,
+   40,
+   29,
+   8
+  ],
+  "operating": [
+   10,
+   33
+  ],
+  "lift": [
+   4,
+   7
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    400,
+    300,
+    320
+   ],
+   "unreliability": 20,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     42,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     29789,
+     55606
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     29552,
+     57186
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     39009,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     15291,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     15657,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     20,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     29789,
+     55606
+    ]
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "enum": "RIDE_TYPE_MINI_ROLLER_COASTER",
+  "name": "mini_rc",
+  "file": "MiniRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   0,
+   68
+  ],
+  "legacyBoost": [
+   0,
+   68,
+   4
+  ],
+  "heights": [
+   16,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    255,
+    240,
+    185
+   ],
+   "unreliability": 13,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     20480,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     50,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     20480,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "enum": "RIDE_TYPE_MINE_RIDE",
+  "name": "mine_ride",
+  "file": "MineRide.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   13,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    275,
+    100,
+    180
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     29789,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     19275,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     21472,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     16732,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     17694720,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     29789,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "enum": "RIDE_TYPE_59",
+  "missing": true
+ },
+ {
+  "id": 90,
+  "enum": "RIDE_TYPE_LIM_LAUNCHED_ROLLER_COASTER",
+  "name": "lim_launched_rc",
+  "file": "LIMLaunchedRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   18,
+   52
+  ],
+  "legacyBoost": [
+   18,
+   52
+  ],
+  "heights": [
+   35,
+   24,
+   5,
+   7
+  ],
+  "operating": [
+   10,
+   31
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    290,
+    150,
+    220
+   ],
+   "unreliability": 25,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     15,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "enum": "RIDE_TYPE_HYPERCOASTER",
+  "name": "hypercoaster",
+  "file": "Hypercoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   25,
+   25
+  ],
+  "legacyBoost": [
+   25,
+   25
+  ],
+  "heights": [
+   55,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    300,
+    50,
+    20
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     20,
+     30
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "enum": "RIDE_TYPE_HYPER_TWISTER",
+  "name": "hyper_twister",
+  "file": "HyperTwister.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   68
+  ],
+  "legacyBoost": [
+   17,
+   68
+  ],
+  "heights": [
+   61,
+   24,
+   8,
+   9
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   5,
+   8
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    350,
+    40,
+    30
+   ],
+   "unreliability": 15,
+   "shelter": null,
+   "relax": true,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     32768,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     20,
+     30
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     32768,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "enum": "RIDE_TYPE_MONSTER_TRUCKS",
+  "name": "monster_trucks",
+  "file": "MonsterTrucks.h",
+  "category": "gentle",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "showInTrackDesigner",
+   "slightlyInterestingToLookAt",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   18,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    200,
+    50,
+    0
+   ],
+   "unreliability": 12,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     15,
+     0,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     14860,
+     0,
+     11437
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     0,
+     0
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     6553,
+     4681
+    ],
+    [
+     "bonusProximity",
+     0,
+     11183,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     8366,
+     0,
+     0
+    ],
+    [
+     "requirementLength",
+     13107200,
+     8,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "enum": "RIDE_TYPE_SPINNING_WILD_MOUSE",
+  "name": "spinning_wild_mouse",
+  "file": "SpinningWildMouse.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   16,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    250,
+    210
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     8,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     102400,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLateralGs",
+     150,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     11141120,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     102400,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "enum": "RIDE_TYPE_CLASSIC_MINI_ROLLER_COASTER",
+  "name": "classic_mini_rc",
+  "file": "ClassicMiniRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowDoorsOnTrack",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   16
+  ],
+  "legacyBoost": [
+   17,
+   16,
+   1
+  ],
+  "heights": [
+   15,
+   24,
+   4,
+   7
+  ],
+  "operating": [
+   5,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    240,
+    280,
+    190
+   ],
+   "unreliability": 13,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     20480,
+     23831,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     25700,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     10,
+     12
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     9760,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     6,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     458752,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     20480,
+     23831,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "enum": "RIDE_TYPE_HYBRID_COASTER",
+  "name": "hybrid_rc",
+  "file": "HybridCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   15,
+   52
+  ],
+  "legacyBoost": [
+   15,
+   52
+  ],
+  "heights": [
+   43,
+   24,
+   13,
+   13
+  ],
+  "operating": [
+   10,
+   27
+  ],
+  "lift": [
+   5,
+   11
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    380,
+    100,
+    45
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     400497,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     34179,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     34952,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     15,
+     25
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     14,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "enum": "RIDE_TYPE_SINGLE_RAIL_ROLLER_COASTER",
+  "name": "single_rail_rc",
+  "file": "SingleRailRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   15,
+   52
+  ],
+  "legacyBoost": [
+   15,
+   52
+  ],
+  "heights": [
+   28,
+   24,
+   5,
+   7
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   5,
+   8
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    350,
+    60,
+    40
+   ],
+   "unreliability": 16,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     36864,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     15,
+     25
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     14,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     40,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "enum": "RIDE_TYPE_ALPINE_COASTER",
+  "name": "alpine_rc",
+  "file": "AlpineCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMoreVehiclesThanStationFits",
+   "allowMusic",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "guestsWillRideAgain",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "noTestMode",
+   "supportsMultipleColourSchemes",
+   "upInclineRequiresLift"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   18,
+   24,
+   3,
+   7
+  ],
+  "operating": [
+   5,
+   18
+  ],
+  "lift": [
+   4,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    230,
+    210,
+    104
+   ],
+   "unreliability": 7,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     75,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     300,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusTurns",
+     0,
+     29721,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     8738,
+     5461,
+     6553
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementMaxSpeed",
+     327680,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "enum": "RIDE_TYPE_CLASSIC_WOODEN_ROLLER_COASTER",
+  "name": "classic_wooden_rc",
+  "file": "ClassicWoodenRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   0,
+   68
+  ],
+  "legacyBoost": [
+   0,
+   68
+  ],
+  "heights": [
+   24,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   3,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    280,
+    260,
+    200
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     34555,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     12,
+     22
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     1,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     1,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     1,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     1,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     1,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     34555,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "enum": "RIDE_TYPE_CLASSIC_STAND_UP_ROLLER_COASTER",
+  "name": "classic_stand_up_rc",
+  "file": "ClassicStandUpRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": null,
+  "legacyBoost": null,
+  "heights": [
+   30,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   4,
+   6
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    250,
+    300,
+    300
+   ],
+   "unreliability": 17,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     10,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     123987,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     59578
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     34952,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     12850,
+     28398,
+     30427
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     20,
+     30
+    ],
+    [
+     "bonusProximity",
+     0,
+     17893,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     5577,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     50,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     59578
+    ]
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "enum": "RIDE_TYPE_LSM_LAUNCHED_ROLLER_COASTER",
+  "name": "lsm_rc",
+  "file": "LSMLaunchedRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowCableLiftHill",
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   17,
+   68
+  ],
+  "legacyBoost": [
+   17,
+   68,
+   2
+  ],
+  "heights": [
+   33,
+   24,
+   9,
+   11
+  ],
+  "operating": [
+   2,
+   10
+  ],
+  "lift": [
+   5,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    385,
+    40,
+    35
+   ],
+   "unreliability": 14,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     764,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     291271,
+     436906,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     24576,
+     35746,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     34767,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     29127,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     15420,
+     32768,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     15,
+     20
+    ],
+    [
+     "bonusProximity",
+     0,
+     20130,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     6693,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     24576,
+     35746,
+     49648
+    ]
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "enum": "RIDE_TYPE_CLASSIC_WOODEN_TWISTER_ROLLER_COASTER",
+  "name": "classic_wooden_twister_rc",
+  "file": "ClassicWoodenTwisterRollerCoaster.h",
+  "category": "rollerCoaster",
+  "flags": [
+   "allowMultipleCircuits",
+   "allowMusic",
+   "allowReversedTrains",
+   "canSynchroniseWithAdjacentStations",
+   "checkForStalling",
+   "checkGForces",
+   "guestsWillRideAgain",
+   "hasAirTime",
+   "hasDataLogging",
+   "hasDrops",
+   "hasEntranceAndExit",
+   "hasGForces",
+   "hasLeaveWhenAnotherVehicleArrivesAtStation",
+   "hasLoadOptions",
+   "hasTrack",
+   "hasTrackColourAdditional",
+   "hasTrackColourMain",
+   "hasTrackColourSupports",
+   "hasVehicleColours",
+   "interestingToLookAt",
+   "showInTrackDesigner",
+   "supportsMultipleColourSchemes"
+  ],
+  "boost": [
+   0,
+   68
+  ],
+  "legacyBoost": [
+   0,
+   68
+  ],
+  "heights": [
+   24,
+   24,
+   8,
+   11
+  ],
+  "operating": [
+   7,
+   27
+  ],
+  "lift": [
+   3,
+   5
+  ],
+  "ratings": {
+   "calc": "normal",
+   "base": [
+    320,
+    260,
+    200
+   ],
+   "unreliability": 19,
+   "shelter": null,
+   "relax": false,
+   "mods": [
+    [
+     "bonusLength",
+     6000,
+     873,
+     0,
+     0
+    ],
+    [
+     "bonusSynchronisation",
+     0,
+     40,
+     5,
+     0
+    ],
+    [
+     "bonusTrainLength",
+     0,
+     187245,
+     0,
+     0
+    ],
+    [
+     "bonusMaxSpeed",
+     0,
+     44281,
+     88562,
+     35424
+    ],
+    [
+     "bonusAverageSpeed",
+     0,
+     364088,
+     655360,
+     0
+    ],
+    [
+     "bonusDuration",
+     150,
+     26214,
+     0,
+     0
+    ],
+    [
+     "bonusGForces",
+     0,
+     40960,
+     34555,
+     49648
+    ],
+    [
+     "bonusTurns",
+     0,
+     26749,
+     43458,
+     45749
+    ],
+    [
+     "bonusDrops",
+     0,
+     40777,
+     46811,
+     49152
+    ],
+    [
+     "bonusSheltered",
+     0,
+     16705,
+     30583,
+     35108
+    ],
+    [
+     "bonusReversedTrains",
+     0,
+     2,
+     12,
+     22
+    ],
+    [
+     "bonusProximity",
+     0,
+     22367,
+     0,
+     0
+    ],
+    [
+     "bonusScenery",
+     0,
+     11155,
+     0,
+     0
+    ],
+    [
+     "requirementDropHeight",
+     12,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementMaxSpeed",
+     655360,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNegativeGs",
+     10,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementLength",
+     24248320,
+     2,
+     2,
+     2
+    ],
+    [
+     "requirementNumDrops",
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     "penaltyLateralGs",
+     0,
+     40960,
+     34555,
+     49648
+    ]
+   ]
+  }
+ }
+]

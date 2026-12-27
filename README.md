@@ -4,6 +4,8 @@ An OpenRCT2 plugin that predicts a coaster's excitement, intensity and nausea wh
 
 The game only rates a coaster after a test run. This plugin simulates that run over the track you have built so far, using ports of the game's own physics and ratings code, and updates after each piece.
 
+![The Ride Requirements window next to a finished hybrid coaster, showing predicted and tested ratings, requirements, and how much each stat adds to each rating](docs/window.png)
+
 ## What it shows
 
 - Predicted excitement, intensity and nausea

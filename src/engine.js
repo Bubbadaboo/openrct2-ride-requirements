@@ -168,7 +168,7 @@ function* simulateSteps(opts) {
 
     // Ride measurement state (Ride fields used by UpdateMeasurements)
     const m = {
-        maxSpeed: 0, averageSpeed: 0, avgTimeout: 0, segmentTime: 0, segmentLength: 0,
+        maxSpeed: 0, averageSpeed: 0, avgTimeout: 0, segmentTime: 0, segmentLength: 0, firstLength: 0,
         prevVertG: 100, prevLatG: 0, maxPosG: 100, maxNegG: 100, maxLatG: 0, airTime: 0,
         curPiece: -1, flags: 0, turnDefault: 0, turnBanked: 0, turnSloped: 0,
         numDrops: 0, highestDrop: 0, startDrop: 0, numInversions: 0, numHelices: 0,
@@ -611,6 +611,7 @@ function* simulateSteps(opts) {
             if (r.atStation || (r.end && r.anyOrigin)) {
                 if (sub !== 0 && completedLap) { state = 'departing'; continue; }
                 segment++;
+                if (m.firstLength === 0 && m.segmentTime > 0) m.firstLength = m.segmentLength;
                 const next = steps[head.step].pi + 1;
                 if (segment >= (opts.numStations || 1) || next >= pieces.length
                     // an open track ends the run only when a shuttle is back where it started
@@ -802,7 +803,7 @@ function calcRatings(rtd, st, ride) {
     const scaled = (sub, mod) => [(sub.e * mod[2]) >> 16, (sub.i * mod[3]) >> 16, (sub.n * mod[4]) >> 16];
 
     const req = (name, ok, have, need, mod, desc) => {
-        notes.push({ name, ok, have, need, divisor: mod[2], desc });
+        notes.push({ name, ok, have, need, divisors: [mod[2], mod[3], mod[4]], desc });
         if (!ok) {
             r.e = idiv(r.e, mod[2]);
             r.i = idiv(r.i, mod[3]);
@@ -853,7 +854,7 @@ function calcRatings(rtd, st, ride) {
                 if (ride.mode === DATA.modes.downwardLaunch) ratingsAdd(r, mod[2], mod[3], mod[4]);
                 break;
             case 'requirementLength':
-                req('Ride length', totalLength >= mod[1], totalLength, mod[1], mod, 'length'); break;
+                req(st.firstLength < totalLength ? 'To 2nd station' : 'Ride length', st.firstLength >= mod[1], st.firstLength, mod[1], mod, 'length'); break;
             case 'requirementMaxSpeed':
                 req('Max speed', st.maxSpeed >= mod[1], st.maxSpeed, mod[1], mod, 'speed'); break;
             case 'requirementLateralGs':
@@ -887,7 +888,7 @@ function calcRatings(rtd, st, ride) {
         } else if (kind === 'requirementDropHeight' || kind === 'requirementNumDrops' || kind === 'requirementNegativeGs') {
             notes.push({ name: kind === 'requirementDropHeight' ? 'Drop height' : kind === 'requirementNumDrops' ? 'Drops' : 'Negative G',
                 ok: true, relaxed: true, have: kind === 'requirementDropHeight' ? st.highestDrop : kind === 'requirementNumDrops' ? st.numDrops : st.maxNegG,
-                need: mod[1], divisor: mod[2], desc: kind === 'requirementDropHeight' ? 'height' : kind === 'requirementNumDrops' ? 'count' : 'negg' });
+                need: mod[1], divisors: [mod[2], mod[3], mod[4]], desc: kind === 'requirementDropHeight' ? 'height' : kind === 'requirementNumDrops' ? 'count' : 'negg' });
         }
         const mark = kind === 'bonusGForces' ? mulMod(gShares(), mod) : kind === 'bonusTurns' ? mulMod(turnShares(), mod)
             : kind === 'bonusDrops' ? mulMod(dropShares(), mod) : null;
@@ -925,6 +926,8 @@ function finishStats(m) {
     const avg = m.segmentTime > 0 ? Math.floor(m.averageSpeed / m.segmentTime) : 0;
     return {
         maxSpeed: m.maxSpeed, avgSpeed: avg, segmentTime: m.segmentTime, segmentLength: m.segmentLength,
+        // the length requirement only looks at the first measured stretch between stations
+        firstLength: m.firstLength || m.segmentLength,
         maxPosG: m.maxPosG, maxNegG: m.maxNegG, maxLatG: m.maxLatG, airTime: m.airTime,
         turnDefault: m.turnDefault, turnBanked: m.turnBanked, turnSloped: m.turnSloped,
         numDrops: m.numDrops, highestDrop: m.highestDrop, numInversions: m.numInversions, numHelices: m.numHelices,

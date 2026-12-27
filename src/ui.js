@@ -3,7 +3,7 @@
 // ---------------------------------------------------------------------------
 
 const WIN = 'ride-requirements';
-const W = 440, H = 500;
+const W = 440, H = 524;
 const RATING_NAMES = ['Low', 'Medium', 'High', 'Very high', 'Extreme', 'Ultra-extreme'];
 const TRACK_EVENTS = ['trackplace', 'trackremove', 'tracksetbrakespeed', 'ridesetsetting', 'ridesetvehicle',
     'ridesetstatus', 'trackdesign', 'footpathplace', 'footpathremove', 'smallsceneryplace', 'smallsceneryremove',
@@ -40,6 +40,12 @@ function fmtReq(n, v) {
 // effect of one stat on excitement, intensity and nausea
 function fmtEffect(v) {
     return (v || [0, 0, 0]).map((x) => (x === 0 ? '' : (x < 0 ? '{RED}-' : '+') + rating(Math.abs(x))));
+}
+
+// what a missed requirement does. Some types leave intensity or nausea alone.
+function fmtMissed(d) {
+    if (d[0] === d[1] && d[0] === d[2]) return d[0] > 1 ? 'ratings /' + d[0] : '';
+    return ['E', 'I', 'N'].map((k, i) => (d[i] > 1 ? k + ' /' + d[i] : '')).filter((t) => t).join(', ');
 }
 
 function fmtNeed(n) {
@@ -176,7 +182,7 @@ function render() {
         if (res.ratings) {
             for (const n of res.ratings.notes) {
                 const mark = n.relaxed ? '{GREY}-' : n.ok ? '{GREEN}OK' : '{RED}NO';
-                const effect = n.relaxed ? 'waived (inversions)' : n.name === 'Unsheltered' || n.divisor <= 1 ? '' : 'ratings /' + n.divisor;
+                const effect = n.relaxed ? 'waived (inversions)' : fmtMissed(n.divisors);
                 items.push([mark, n.name, fmtReq(n, n.have), fmtNeed(n), effect]);
             }
             if (items.length === 0) items.push(['', 'No requirements for this type', '', '', '']);
@@ -211,7 +217,7 @@ function render() {
             extra('sheltered', 'Sheltered track', context.formatString('{LENGTH}', st.shelteredLength >> 16));
             row('proximity', 'Proximity score', String(st.proximityScore), '');
             row('scenery', 'Scenery score', String(st.sceneryScore), '');
-            row('train', 'Train', res.train.cars.length + ' cars' + (res.train.fromTrain ? '' : ' (assumed)'), '');
+            row('train', 'Train', res.train.cars.length + ' cars', '');
             extra('sync', 'Synchronised');
             extra('reversers', 'Reversers', String(st.reversers));
             extra('reversedTrains', 'Reversed trains');
@@ -240,8 +246,8 @@ function render() {
         notes.push('{YELLOW}Station ' + res.missing.map((i) => i + 1).join(', ') + ' has no entrance: track after it '
             + (res.track.complete ? "isn't" : "won't be") + ' rated.');
     }
-    if (res.ratings && rideObj && !tested) notes.push('{GREY}Test the ride to compare with the game.');
     if (res.train && !res.train.fromTrain) notes.push('{GREY}Train size assumed until the ride has trains.');
+    if (res.ratings && rideObj && !tested) notes.push('{GREY}Test the ride to compare with the game.');
     set('note1', notes[0] || '');
     set('note2', S.checkText || notes[1] || '');
 }
@@ -323,22 +329,22 @@ function openWindow() {
         { type: 'label', name: 'nau', x: 10, y: y + 70, width: W - 20, height: 12, text: '' },
         { type: 'listview', name: 'reqs', x: 5, y: y + 88, width: W - 10, height: 74, scrollbars: 'vertical', isStriped: true,
             showColumnHeaders: true, columns: [{ header: '', width: 22 }, { header: 'Requirement', width: 110 }, { header: 'Now', width: 85 },
-                { header: 'Needs', width: 100 }, { header: 'If missed', width: 90 }], items: [] },
-        { type: 'listview', name: 'stats', x: 5, y: y + 166, width: W - 10, height: 238, scrollbars: 'vertical', isStriped: true,
+                { header: 'Needs', width: 92 }, { header: 'If missed', width: 100 }], items: [] },
+        { type: 'listview', name: 'stats', x: 5, y: y + 166, width: W - 10, height: 274, scrollbars: 'vertical', isStriped: true,
             showColumnHeaders: true, columns: [{ header: 'Stat', width: 118 }, { header: 'Predicted', width: 80 }, { header: 'Tested', width: 80 },
                 { header: 'Excite', width: 46 }, { header: 'Intens', width: 46 }, { header: 'Nausea', width: 46 }], items: [] },
-        { type: 'label', x: 5, y: y + 410, width: 90, height: 12, text: 'Cars per train:' },
-        { type: 'spinner', name: 'cars', x: 95, y: y + 408, width: 75, height: 14, text: 'auto',
+        { type: 'label', x: 5, y: y + 446, width: 90, height: 12, text: 'Cars per train:' },
+        { type: 'spinner', name: 'cars', x: 95, y: y + 444, width: 75, height: 14, text: 'auto',
             onIncrement: () => { const cur = S.numCars || (S.result && S.result.train ? S.result.train.cars.length : 1); const ride = map.getRide(S.rideId); S.numCars = Math.min(cur + 1, ride ? ride.object.maxCarsInTrain : 12); recalc(true); },
             onDecrement: () => { const cur = S.numCars || (S.result && S.result.train ? S.result.train.cars.length : 1); const ride = map.getRide(S.rideId); S.numCars = Math.max(cur - 1, ride ? Math.max(1, ride.object.minCarsInTrain) : 1); recalc(true); },
             onClick: () => { S.numCars = 0; recalc(true); } },
-        { type: 'label', x: 180, y: y + 410, width: 50, height: 12, text: 'Launch:' },
-        { type: 'spinner', name: 'launch', x: 225, y: y + 408, width: 90, height: 14, text: 'n/a',
+        { type: 'label', x: 180, y: y + 446, width: 50, height: 12, text: 'Launch:' },
+        { type: 'spinner', name: 'launch', x: 225, y: y + 444, width: 90, height: 14, text: 'n/a',
             onIncrement: () => { stepLaunch(1); },
             onDecrement: () => { stepLaunch(-1); },
             onClick: () => { delete S.launch[S.rideId]; recalc(true); } },
-        { type: 'label', name: 'note1', x: 5, y: y + 428, width: W - 10, height: 12, text: '' },
-        { type: 'label', name: 'note2', x: 5, y: y + 440, width: W - 10, height: 12, text: '' },
+        { type: 'label', name: 'note1', x: 5, y: y + 464, width: W - 10, height: 12, text: '' },
+        { type: 'label', name: 'note2', x: 5, y: y + 476, width: W - 10, height: 12, text: '' },
         { type: 'label', x: 5, y: H - 14, width: 150, height: 12, text: '{GREY}Ride Requirements ' + VERSION },
     ];
 

@@ -14,7 +14,7 @@ The game only rates a coaster after a test run. This plugin simulates that run o
 
 ## Install
 
-1. Download `dist/ride-requirements.js`.
+1. Download `ride-requirements.js` from the [latest release](https://github.com/Bubbadaboo/openrct2-ride-requirements/releases/latest).
 2. Put it in the `plugin` folder inside your OpenRCT2 user folder. On Windows that is usually `Documents\OpenRCT2\plugin`.
 3. Restart OpenRCT2.
 4. Open **Ride Requirements** from the map menu on the toolbar, or press Ctrl+Shift+R.
